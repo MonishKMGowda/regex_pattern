@@ -8,9 +8,9 @@ This is a two-part resource built for real-world developer use.
 
 ---
 
-## 📦 What’s Inside
+## What’s Inside
 
-### 1️⃣ Regex Cheatsheet (Readable + Memorable)
+### 1️. Regex Cheatsheet (Readable + Memorable)
 
 A compact reference covering patterns we actually use.
 
@@ -25,11 +25,11 @@ Clear examples. Easy to scan. No academic overload.
 - Capture currency values  
 - Replace emails with `[EMAIL]` for anonymization  
 
-👉 **Cheatsheet Link:** [https://github.com/MonishKMGowda/regex_pattern/blob/main/RegEx%20Cheatsheet.xlsx]
+**Cheatsheet Link:** [https://github.com/MonishKMGowda/regex_pattern/blob/main/RegEx%20Cheatsheet.xlsx]
 
 ---
 
-### 2️⃣ Regex Playground Notebook
+### 2. Regex Playground Notebook
 
 A hands-on notebook with copy-paste-ready examples.
 
@@ -43,11 +43,11 @@ Test patterns directly. Modify them. Break them. Fix them.
 - Sanitizing user inputs  
 - Currency and numeric extraction  
 
-👉 **Notebook Link:** [https://github.com/MonishKMGowda/regex_pattern/blob/main/regex.ipynb]
+**Notebook Link:** [https://github.com/MonishKMGowda/regex_pattern/blob/main/regex.ipynb]
 
 ---
 
-## 🎯 Why This Exists
+## Why This Exists
 
 Regex shows up everywhere in modern workflows, especially when dealing with:
 
@@ -62,5 +62,6 @@ Instead of reinventing patterns every time, this gives you a solid base you can 
 No heavy theory. Just patterns that save time.
 
 ---
+
 
 If there’s a pattern you use often and don’t see here, suggest it and we’ll expand the list.
